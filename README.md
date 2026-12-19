@@ -75,221 +75,66 @@ Competí en **WorldSkills 2025** en la categoría de IT soluciones de software, 
 
 ---
 
-## 🐍 Python & Ciberseguridad
-
-- Desarrollo de herramientas educativas de hacking ético en Python 3
-- Cracking de hashes (MD5, SHA-1, SHA-256) mediante ataques de diccionario
-- OSINT y búsqueda de perfiles en múltiples plataformas simultáneamente
-- Escaneo de puertos TCP con multithreading
-- Manejo de `hashlib`, `requests`, `socket`, `argparse`, `concurrent.futures`
-- Uso de Kali Linux como entorno principal de desarrollo en seguridad
-
----
-
-## 🐧 Experiencia con Linux
-
-- Manejo de terminal (`cat`, `grep`, `kill`, `chmod`, `ps`)
-- Gestión de procesos y monitoreo del sistema
-- Administración de permisos y usuarios
-- Uso de herramientas de red (`arp-scan`, `ping`, `netstat`)
-- Automatización básica con Bash
-- Configuración de entornos en Linux y WSL
-
----
-
 ## 📂 Proyectos Destacados
 
----
+### 💀 [DarkSuite](https://github.com/YeinerParraRincon/DarkSuite) — Herramientas de seguridad en Python
 
-### 💀 DarkSuite — Suite de Herramientas de Seguridad
+Suite educativa de ciberseguridad construida desde cero para Kali Linux. Un solo menú abre cuatro herramientas:
 
-> 🚧 En desarrollo activo — nuevas herramientas siendo agregadas constantemente.
-
-Colección de herramientas educativas de ciberseguridad construidas desde cero en Python para Kali Linux. Cada una resuelve un problema real de seguridad ofensiva/defensiva.
-
-| Herramienta | Descripción | Repo |
+| Herramienta | Qué hace | Repo |
 |---|---|---|
-| 👻 **DarkHash** | Hash Cracker — MD5, SHA-1, SHA-256, SHA-512 por diccionario | [→ Ver repo](https://github.com/YeinerParraRincon/DarkHash) |
-| 🔍 **DarkFinder** | OSINT Username Finder — busca perfiles en 25+ plataformas | [→ Ver repo](https://github.com/YeinerParraRincon/DarkFinder) |
-| 🗺️ **DarkMap** | Port Scanner TCP — escaneo de puertos con multithreading | [→ Ver repo](https://github.com/YeinerParraRincon/DarkMap) |
-
-`Python` `Kali Linux` `OSINT` `Networking` `Hacking Ético` `Threading`
-
-[→ Ver repositorio completo](https://github.com/YeinerParraRincon/DarkSuite)
-
----
-
-### 👻 [DarkHash — Hash Cracker Educativo](https://github.com/YeinerParraRincon/DarkHash)
-
-Herramienta de línea de comandos para análisis y cracking de hashes, construida para Kali Linux con fines educativos y de hacking ético.
-
-**¿Qué hace?** Detecta automáticamente el tipo de hash y lo crackea usando un diccionario personalizable.
+| 👻 **DarkHash** | Identifica y crackea hashes MD5, SHA-1, SHA-256 y SHA-512 por diccionario | [→ Ver repo](https://github.com/YeinerParraRincon/DarkHash) |
+| 🔍 **DarkFinder** | Busca un nombre de usuario en 25 plataformas al mismo tiempo | [→ Ver repo](https://github.com/YeinerParraRincon/DarkFinder) |
+| 🗺️ **DarkMap** | Escanea puertos TCP con hilos en paralelo | [→ Ver repo](https://github.com/YeinerParraRincon/DarkMap) |
+| 🕵️ **DarkSearch** | Analiza archivos ZIP en busca de contenido sospechoso | [→ Ver repo](https://github.com/YeinerParraRincon/DarkSearch) |
 
 ```bash
-# Crackear un hash MD5
-python darkhash.py -H 5f4dcc3b5aa765d61d8327deb882cf99 -w rockyou.txt
+git clone https://github.com/YeinerParraRincon/DarkSuite.git
+cd DarkSuite && pip install -r requirements.txt
+python3 DarkSuite.py -m 2   # abre DarkHash
 ```
 
-```
-╔══════════════════════════════════════════╗
-║           DarkHash v1.0 — by Yeiner      ║
-╠══════════════════════════════════════════╣
-║  Hash    : 5f4dcc3b5aa765d61d8327deb882cf99
-║  Tipo    : MD5 (detectado automáticamente)
-║  Wordlist: rockyou.txt (14,344,391 palabras)
-╠══════════════════════════════════════════╣
-║  [✓] HASH CRACKEADO
-║  Contraseña encontrada : password
-║  Intentos realizados   : 3,432
-║  Tiempo                : 0.87s
-╚══════════════════════════════════════════╝
-```
-
-```bash
-# Generar hash desde texto plano
-python darkhash.py -t "mipassword" --generate sha256
-```
+Ejemplo real de DarkHash con la wordlist que trae el repo:
 
 ```
-[SHA-256] mipassword → e3b9e4d1f3a...9c2d
+$ python3 darkhash.py -c 5f4dcc3b5aa765d61d8327deb882cf99 -w wordlist.txt
+[*] Tipo detectado : MD5
+[✓] ¡HASH CRACKEADO!
+    Texto    : password
+    Intentos : 54
 ```
 
-**Características:**
-- Soporte MD5, SHA-1, SHA-256, SHA-512
-- Detección automática del tipo de hash por longitud
-- Ataque por diccionario con wordlist personalizable
-- Generación de hashes desde texto plano
-- Interfaz visual en terminal con colores ANSI
-
-`Python` `hashlib` `argparse` `Kali Linux`
-
-[→ Ver repositorio completo](https://github.com/YeinerParraRincon/DarkHash)
+`Python` `Kali Linux` `OSINT` `Redes` `Hacking Ético` `Threading`
 
 ---
 
-### 🔍 [DarkFinder — OSINT Username Finder](https://github.com/YeinerParraRincon/DarkFinder)
+### 🐄 [Ganadería](https://github.com/YeinerParraRincon/Ganaderia) — Sistema web de gestión ganadera
 
-Herramienta OSINT que busca un nombre de usuario en más de 25 plataformas simultáneamente usando multithreading. Inspirada en Sherlock, construida desde cero.
+Plataforma con roles de administrador, veterinario y propietario: registro de animales, historial de salud, recuperación de contraseña por correo y reportes en PDF.
 
-**¿Qué hace?** Dado un username, lanza búsquedas paralelas en todas las plataformas configuradas y reporta dónde existe ese perfil.
-
-```bash
-python darkfinder.py -u yeinerdev
-```
-
-```
-╔══════════════════════════════════════════╗
-║        DarkFinder v1.0 — OSINT Tool      ║
-╠══════════════════════════════════════════╣
-║  Target   : yeinerdev
-║  Platforms: 25
-║  Threads  : 10
-╠══════════════════════════════════════════╣
-
-  [✓] GitHub        → https://github.com/yeinerdev
-  [✓] Instagram     → https://instagram.com/yeinerdev
-  [✓] Twitter/X     → https://twitter.com/yeinerdev
-  [✓] Reddit        → https://reddit.com/u/yeinerdev
-  [✓] Dev.to        → https://dev.to/yeinerdev
-  [✗] TikTok        → No encontrado
-  [✗] Pinterest     → No encontrado
-  [✗] Twitch        → No encontrado
-
-╠══════════════════════════════════════════╣
-║  Encontrado en  : 5 / 25 plataformas
-║  Tiempo total   : 2.3s (paralelo)
-╚══════════════════════════════════════════╝
-```
-
-**Características:**
-- Búsqueda paralela en 25+ plataformas con `ThreadPoolExecutor`
-- Detección inteligente de falsos positivos por redirects
-- Base de datos de sitios extensible mediante `sites.json`
-- Resultados en tiempo real con `as_completed`
-
-`Python` `requests` `OSINT` `Threading` `Kali Linux`
-
-[→ Ver repositorio completo](https://github.com/YeinerParraRincon/DarkFinder)
+`PHP` `MySQL` `PHPMailer` `Dompdf`
 
 ---
 
-### 🗺️ [DarkMap — Port Scanner TCP](https://github.com/YeinerParraRincon/DarkMap)
+### 🏆 [Proyectos WorldSkills](https://github.com/YeinerParraRincon/Proyectos-Wordskills) — Preparación para la competencia nacional
 
-Escáner de puertos TCP construido desde cero en Python con multithreading. Detecta puertos abiertos e identifica servicios comunes — funciona sobre IPs y dominios.
+Más de 30 proyectos en C# hechos bajo tiempo de competencia para WorldSkills 2025: APIs REST, Entity Framework y Windows Forms.
 
-**¿Qué hace?** Lanza 100+ conexiones simultáneas para escanear un rango de puertos y reportar cuáles están activos con el servicio que corren.
-
-```bash
-python darkmap.py -i scanme.nmap.org -p 1-1000
-```
-
-```
-╔══════════════════════════════════════════╗
-║          DarkMap v1.0 — Port Scanner     ║
-╠══════════════════════════════════════════╣
-║  Target  : scanme.nmap.org
-║  IP      : 45.33.32.156
-║  Rango   : 1 - 1000
-║  Hilos   : 100
-╠══════════════════════════════════════════╣
-
-  PORT     STATE    SERVICE
-  ──────────────────────────
-  22    │  OPEN  │  SSH
-  80    │  OPEN  │  HTTP
-  443   │  OPEN  │  HTTPS
-  3306  │  OPEN  │  MySQL
-  8080  │  OPEN  │  HTTP-Alt
-
-╠══════════════════════════════════════════╣
-║  Puertos abiertos : 5 / 1000
-║  Tiempo total     : 4.1s  ← (vs ~100s sin threading)
-╚══════════════════════════════════════════╝
-```
-
-```bash
-# Escaneo rápido de puertos más comunes
-python darkmap.py -i 192.168.1.1 --top
-```
-
-```
-  22   │  OPEN  │  SSH
-  80   │  OPEN  │  HTTP
-  [Resto cerrados]   Tiempo: 0.9s
-```
-
-**Características:**
-- Escaneo TCP con `socket` puro, sin dependencias externas
-- 100+ hilos paralelos con `ThreadPoolExecutor`
-- Soporte para IPs y dominios (resolución automática)
-- Detección de servicios comunes (SSH, HTTP, MySQL, RDP, FTP...)
-- Modo `--top` para los 100 puertos más relevantes
-
-`Python` `socket` `Threading` `Redes` `Kali Linux`
-
-[→ Ver repositorio completo](https://github.com/YeinerParraRincon/DarkMap)
+`C#` `.NET` `ASP.NET Core` `Entity Framework`
 
 ---
 
-### 🐄 [Ganadería — Plataforma Web Completa](https://github.com/YeinerParraRincon/Ganaderia)
+### ⚡ [API Code Generator](https://github.com/YeinerParraRincon/api-code-generator) — Generador de código para APIs REST
 
-Sistema web completo para la gestión ganadera — registro de animales, control de inventario y producción.
+Escribe la URL de una API y genera el código `fetch` listo para copiar, la prueba en vivo y trae un mini curso para aprender a consumir APIs.
 
-`HTML` `CSS` `JavaScript` `PHP` `MySQL`
-
----
-
-### 🏆 [Proyectos WorldSkills — Competencia Nacional](https://github.com/YeinerParraRincon/Proyectos-Wordskills)
-
-Proyectos desarrollados bajo presión de competencia para WorldSkills 2025.
-
-`C#` `.NET`
+`HTML` `TailwindCSS` `JavaScript`
 
 ---
 
-### ⚡ [API Code Generator](https://github.com/YeinerParraRincon/api-code-generator)
+### 🍅 [Pomodoro](https://github.com/YeinerParraRincon/Pomodoro) — Temporizador de estudio
 
-Generador automático de código para consumo de APIs REST.
+Temporizador con modos Pomodoro, descanso corto y descanso largo, con contador de sesiones.
 
 `HTML` `TailwindCSS` `JavaScript`
 
