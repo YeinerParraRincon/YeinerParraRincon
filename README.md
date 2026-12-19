@@ -12,66 +12,50 @@
 
 ---
 
+<div align="center">
+
+![WorldSkills Nacional](https://img.shields.io/badge/🥈_WorldSkills_Colombia_2025-Subcampeón_Nacional-C0C0C0?style=for-the-badge&labelColor=0D1117)
+![WorldSkills Regional](https://img.shields.io/badge/🥇_WorldSkills_Caldas_2025-Primer_lugar-FFD700?style=for-the-badge&labelColor=0D1117)
+![SENA](https://img.shields.io/badge/SENA-Tecnólogo_ADSO-39A900?style=for-the-badge&labelColor=0D1117)
+
+</div>
+
 ## 👋 Hola, soy Yeiner
 
-💻 **Full-Stack Developer con mayor enfoque en Backend**
-🔐 En proceso de especialización en **Ciberseguridad y Hacking Ético**
+Desarrollador **Full-Stack con enfoque en Backend**, formado en el **SENA** como Tecnólogo en Análisis y Desarrollo de Software. Construyo aplicaciones completas, desde apps móviles con Kotlin hasta servicios web con Laravel y .NET, y hoy me estoy especializando en **ciberseguridad y hacking ético** con mis propias herramientas en Python.
 
-Desarrollador de 18 años formado en el **SENA** como Tecnólogo en Análisis y Desarrollo de Software (ADSO). Tengo experiencia construyendo aplicaciones completas — desde interfaces móviles con Kotlin hasta APIs con Laravel — pero mi verdadero foco está en el **backend y la seguridad**.
-
-Actualmente desarrollo herramientas en **Python** orientadas a hacking ético, redes y OSINT, agrupadas bajo mi suite personal **DarkSuite**.
-
-Competí en **WorldSkills 2025** en la categoría de IT soluciones de software, logrando:
-
-- 🥇 **Primer lugar Regional** — WorldSkills Caldas 2025
-- 🏆 **Segundo Pre-Nacional** — WorldSkills Colombia 2025
-- 🥈 **Segundo lugar Nacional** — WorldSkills Colombia 2025
-
-> *"El código es arte, la excelencia es el estándar."*
+```python
+class Yeiner:
+    rol         = "Full-Stack Developer · enfoque Backend"
+    ubicacion   = "La Dorada, Caldas, Colombia 🇨🇴"
+    formacion   = "Tecnólogo ADSO — SENA"
+    enfocado_en = ["Backend", "Ciberseguridad", "Hacking Ético"]
+    logros      = {
+        "WorldSkills Caldas 2025":   "🥇 Primer lugar regional",
+        "WorldSkills Colombia 2025": "🥈 Segundo lugar nacional",
+    }
+    lema        = "El código es arte, la excelencia es el estándar."
+```
 
 ---
 
 ## 🛠️ Stack Tecnológico
 
-**Lenguajes**
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,php,js,cs,kotlin&theme=dark" alt="Lenguajes" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=laravel,dotnet,mysql,react,tailwind,html&theme=dark" alt="Frameworks y bases de datos" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=linux,bash,git,github,docker,vscode,postman&theme=dark" alt="Herramientas" />
 
-**Backend & Bases de Datos**
+<br/><br/>
 
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-
-**Ciberseguridad & Scripting**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
-![Hacking Ético](https://img.shields.io/badge/Hacking_Ético-00FF41?style=flat-square&logo=hackthebox&logoColor=black)
-
-**Frontend & Mobile**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-
-**DevOps & Herramientas**
-
-![Linux](https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![OSINT](https://img.shields.io/badge/OSINT-00FF41?style=flat-square&logo=hackthebox&logoColor=black)
 ![WSL](https://img.shields.io/badge/WSL-4D4D4D?style=flat-square&logo=windows&logoColor=white)
+
+</div>
 
 ---
 
@@ -116,27 +100,14 @@ Plataforma con roles de administrador, veterinario y propietario: registro de an
 
 ---
 
-### 🏆 [Proyectos WorldSkills](https://github.com/YeinerParraRincon/Proyectos-Wordskills) — Preparación para la competencia nacional
+### 🧩 Más proyectos
 
-Más de 30 proyectos en C# hechos bajo tiempo de competencia para WorldSkills 2025: APIs REST, Entity Framework y Windows Forms.
-
-`C#` `.NET` `ASP.NET Core` `Entity Framework`
-
----
-
-### ⚡ [API Code Generator](https://github.com/YeinerParraRincon/api-code-generator) — Generador de código para APIs REST
-
-Escribe la URL de una API y genera el código `fetch` listo para copiar, la prueba en vivo y trae un mini curso para aprender a consumir APIs.
-
-`HTML` `TailwindCSS` `JavaScript`
-
----
-
-### 🍅 [Pomodoro](https://github.com/YeinerParraRincon/Pomodoro) — Temporizador de estudio
-
-Temporizador con modos Pomodoro, descanso corto y descanso largo, con contador de sesiones.
-
-`HTML` `TailwindCSS` `JavaScript`
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| 🏆 [**Proyectos WorldSkills**](https://github.com/YeinerParraRincon/Proyectos-Wordskills) | Más de 30 proyectos hechos con tiempo de competencia para WorldSkills 2025: APIs REST, Entity Framework y Windows Forms | `C#` `.NET` `ASP.NET Core` |
+| ⚡ [**API Code Generator**](https://github.com/YeinerParraRincon/api-code-generator) | Escribe la URL de una API y genera el código `fetch`, lo prueba en vivo y trae un mini curso | `JavaScript` `Tailwind` |
+| 🌱 [**Agricultores Ventas**](https://github.com/YeinerParraRincon/Agricultores-Ventas) | App de ventas agrícolas con inicio de sesión y roles | `React` `PHP` `MySQL` |
+| 🍅 [**Pomodoro**](https://github.com/YeinerParraRincon/Pomodoro) | Temporizador de estudio con tres modos y contador de sesiones | `JavaScript` `Tailwind` |
 
 ---
 
