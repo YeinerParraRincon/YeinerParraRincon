@@ -111,6 +111,24 @@ Plataforma con roles de administrador, veterinario y propietario: registro de an
 
 ---
 
+## 📊 Estadísticas de GitHub
+
+<div align="center">
+
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Contribuciones" width="100%" />
+
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estadísticas" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Horario de trabajo" width="49%" />
+
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Lenguajes por repositorio" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Lenguajes por commits" width="49%" />
+
+<sub>Se actualizan solas cada noche.</sub>
+
+</div>
+
+---
+
 ## 🤝 Contacto
 
 Estoy abierto a proyectos freelance, colaboraciones y oportunidades profesionales.
