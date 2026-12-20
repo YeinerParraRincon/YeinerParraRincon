@@ -111,21 +111,6 @@ Plataforma con roles de administrador, veterinario y propietario: registro de an
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.vercel.app/?user=YeinerParraRincon&theme=tokyonight&hide_border=true&background=0D1117&stroke=7C3AED&ring=7C3AED&fire=F59E0B&currStreakLabel=7C3AED" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api?username=YeinerParraRincon&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&icon_color=7C3AED&title_color=7C3AED&text_color=ffffff" width="49%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeinerParraRincon&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=ffffff" width="40%" />
-
-</div>
-
----
-
 ## 🤝 Contacto
 
 Estoy abierto a proyectos freelance, colaboraciones y oportunidades profesionales.
