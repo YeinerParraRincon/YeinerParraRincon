@@ -1,0 +1,20 @@
+name: Tarjetas de estadísticas del perfil
+
+on:
+  schedule:
+    - cron: "0 5 * * *"   # todos los días a las 12 a. m. de Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
